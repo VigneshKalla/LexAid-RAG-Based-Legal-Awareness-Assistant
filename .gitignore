@@ -1,0 +1,99 @@
+# LexAid Specific
+credentials.yaml
+.env
+.env.example
+*.yaml.user
+hash_output.txt
+secrets.toml
+
+# Python / Environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+eggs/
+lib/
+lib64/
+parts/
+var/
+wheels/
+share/python-wheels/
+pip-wheel-metadata/
+MANIFEST
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+__pypackages__/
+pipenv/
+poetry.lock
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+.streamlit/cache/
+
+# Vector DB & Databases
+chroma_storage/
+chromadb/
+*.sqlite3
+*.db
+*.db-journal
+
+# Data Files 
+data/*.pdf
+data/*.xlsx
+data/*.xls
+data/*.csv
+data/*.docx
+data/*.zip
+data/*.json
+
+# Logs, Cache & Temp
+logs/
+*.log
+.cache/
+tmp/
+temp/
+.ipynb_checkpoints/
+
+# IDE / OS Generated
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing & CI/CD
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+coverage.xml
+.pytest_cache/
+.pytest_cache/
+tox/
+.nox/
+.nyc_output/
+.PYI/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+*.ipynb
